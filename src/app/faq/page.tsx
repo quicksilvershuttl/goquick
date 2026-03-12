@@ -12,7 +12,7 @@ const faqs = [
   },
   {
     q: "How do I make a reservation for Quicksilver airport shuttle service at my destination city?",
-    a: "If you are booking with Quicksilver Airport shuttle or Airport Car Service for only the destination portion of your transportation, choose the "from the airport", "to the airport", "to and from the airport", or "from and to the airport" option on the reservation form. If you are booking transportation for both departure and arrival airports, book the departure transportation first. You will then be given the option of booking service for your destination airport."
+    a: "If you are booking with Quicksilver Airport shuttle or Airport Car Service for only the destination portion of your transportation, choose the \"from the airport\", \"to the airport\", \"to and from the airport\", or \"from and to the airport\" option on the reservation form. If you are booking transportation for both departure and arrival airports, book the departure transportation first. You will then be given the option of booking service for your destination airport."
   },
   {
     q: "How do I find out the fare?",
